@@ -216,12 +216,14 @@ footer .rights{color:var(--ink);font-weight:700;margin-bottom:4px}
 .player-box:fullscreen{aspect-ratio:auto;width:100%;height:100%;border-radius:0}
 .player-box video{width:100%;height:100%;object-fit:contain;background:#000;display:block}
 @media(max-width:640px){
-  .player-overlay{padding:10px}
-  .player-box{border-radius:12px}
+  .player-overlay{padding:0;background:#000;backdrop-filter:none;-webkit-backdrop-filter:none}
+  .player-shell{width:100%;gap:0}
+  .player-bar{padding:calc(10px + env(safe-area-inset-top)) 14px 10px;gap:10px}
+  .player-box{border-radius:0;border:0;box-shadow:none}
   .player-box.vertical{height:min(74svh,640px)}
   .player-title{font-size:.82rem}
   .pv-bigplay{width:64px;height:64px}
-  .pv-controls{padding:22px 10px 10px;gap:7px}
+  .pv-controls{padding:22px 10px calc(10px + env(safe-area-inset-bottom));gap:7px}
   .pv-time{font-size:.7rem;min-width:32px}
 }
 /* reveal */
