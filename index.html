@@ -1258,7 +1258,7 @@ function openNative(vid, file){
   if (p && p.catch) p.catch(function(){ setPlayIcon(false); controls.classList.add('show'); });
 }
 function downloadName(title, vid){
-  var n = (title || '').replace(/[\\/:*?"<>|]+/g, ' - ').replace(/\s+/g, ' ').trim();
+  var n = (title || '').replace(/[:]+/g, '.').replace(/[\\/*?"<>|]+/g, ' - ').replace(/\s+/g, ' ').replace(/\s-\s(?=-)/g, ' ').trim();
   return (n || vid) + '.mp4';
 }
 function setDownload(vid, title, file){
