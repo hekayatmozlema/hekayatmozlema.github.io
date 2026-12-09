@@ -234,6 +234,17 @@ footer .rights{color:var(--ink);font-weight:700;margin-bottom:4px}
   .reveal{opacity:1;transform:none}
   html{scroll-behavior:auto}
 }
+/* --- per-story summaries --- */
+#episodes .grid{grid-template-columns:repeat(auto-fill,minmax(330px,1fr))}
+.sum{padding:0 15px 16px;font-size:.83rem;line-height:1.95;color:var(--dim)}
+.sum p{margin:0 0 10px}
+.sum p:last-child{margin-bottom:0}
+.shorts-grid .short-wrap .sum{padding:11px 2px 0;font-size:.76rem;line-height:1.85}
+@media(max-width:640px){
+  #episodes .grid{grid-template-columns:1fr}
+  .sum{font-size:.86rem;padding:0 12px 14px}
+  .shorts-grid .short-wrap .sum{font-size:.72rem;padding:10px 2px 0}
+}
 </style>
 </head>
 <body>
@@ -1141,17 +1152,6 @@ function playNow(){
   if (!ytPlayer) return;
   ytPlayer.playVideo();
   showControls();
-}
-/* --- per-story summaries --- */
-#episodes .grid{grid-template-columns:repeat(auto-fill,minmax(330px,1fr))}
-.sum{padding:0 15px 16px;font-size:.83rem;line-height:1.95;color:var(--dim)}
-.sum p{margin:0 0 10px}
-.sum p:last-child{margin-bottom:0}
-.shorts-grid .short-wrap .sum{padding:11px 2px 0;font-size:.76rem;line-height:1.85}
-@media(max-width:640px){
-  #episodes .grid{grid-template-columns:1fr}
-  .sum{font-size:.86rem;padding:0 12px 14px}
-  .shorts-grid .short-wrap .sum{font-size:.72rem;padding:10px 2px 0}
 }
 /* episodes served from our own files: plain <video>, same skin, no third-party chrome */
 var LOCAL = {
