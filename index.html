@@ -1419,6 +1419,7 @@ document.querySelectorAll('.card[data-vid]').forEach(function(el){
 });
 document.querySelectorAll('[data-vid]').forEach(function(el){
   el.addEventListener('click', function(e){
+    if (e.target.closest('a[href]')) return;
     e.preventDefault();
     lastCard = el;
     var t = el.dataset.title || (el.querySelector('h3') ? el.querySelector('h3').textContent : '');
