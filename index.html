@@ -258,6 +258,18 @@ footer .rights{color:var(--ink);font-weight:700;margin-bottom:4px}
   .sum{font-size:.86rem;padding:0 12px 14px}
   .shorts-grid .short-wrap .sum{font-size:.72rem;padding:10px 2px 0}
 }
+
+/* read links + written index */
+.card[data-vid]{cursor:pointer}
+.card .read{display:block;margin:0 15px 15px;padding:9px 12px;border:1px solid var(--line);border-radius:10px;
+  font-size:.8rem;font-weight:700;color:var(--red2);text-align:center;background:rgba(193,18,31,.06);transition:border-color .3s,background .3s}
+.card .read:hover{border-color:rgba(229,56,59,.55);background:rgba(193,18,31,.14)}
+.written-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;margin-top:26px}
+.written-card{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;
+  transition:transform .35s,border-color .35s,box-shadow .35s}
+.written-card:hover{transform:translateY(-4px);border-color:rgba(229,56,59,.5);box-shadow:0 14px 34px rgba(0,0,0,.5)}
+.written-card b{display:block;font-size:1rem;margin-bottom:4px;color:var(--ink)}
+.written-card span{font-size:.82rem;color:var(--dim)}
 </style>
 <meta name='google-site-verification' content='g1EXdOLi3vRuLmOVAUGtfM7d6zUrQGRDcgfqUglz2GU' />
 </head>
@@ -269,6 +281,7 @@ footer .rights{color:var(--ink);font-weight:700;margin-bottom:4px}
   <nav>
     <a href="#latest" class="nav-latest">أحدث حكاية</a>
     <a href="#episodes">الحلقات</a>
+    <a href="episodes/">الحكايات مكتوبة</a>
     <a href="#shorts">شورتس</a>
     <a href="#about">عن القناة</a>
     <a href="#contact">تواصل</a>
@@ -329,7 +342,7 @@ footer .rights{color:var(--ink);font-weight:700;margin-bottom:4px}
         <span class="count">6 حلقات</span>
       </div>
       <div class="grid">
-      <a class="card reveal" style="--d:0ms" href="https://www.youtube.com/watch?v=4viNXulRzMc" data-vid="4viNXulRzMc" data-title="آخر مكالمة | الحلقة ٦: الرجوع">
+      <div class="card reveal" role="button" tabindex="0" style="--d:0ms" data-vid="4viNXulRzMc" data-title="آخر مكالمة | الحلقة ٦: الرجوع">
         <div class="thumb">
           <img loading="lazy" src="https://i.ytimg.com/vi/4viNXulRzMc/maxresdefault.jpg" alt="آخر مكالمة | الحلقة ٦: الرجوع" width="480" height="360">
           <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
@@ -341,8 +354,9 @@ footer .rights{color:var(--ink);font-weight:700;margin-bottom:4px}
           <p>المرة دي كبس، وقال: «يا بابا، أنا تعبان من زمان، ومش قادر أكذب عليك تاني». والصمت في الناحية التانية كان أطول من أي كلام.</p>
           <p>الحلقة الأخيرة بتحكي إيه اللي بيحصل لما راجل يقرر يبقى موجود: أول كلمة لأدم، أول خطوة، وليلة عاصم واقف جنب سرير ابنه وبيهمش: «أنا هنا يا آدم، وهفضل هنا».</p>
         </div>
-      </a>
-      <a class="card reveal" style="--d:60ms" href="https://www.youtube.com/watch?v=XmvwOtZUGOw" data-vid="XmvwOtZUGOw" data-title="آخر مكالمة | الحلقة ٥: الصحيان">
+        <a class="read" href="episodes/akher-mokalmah-6.html">اقرأ الحكاية كاملة</a>
+      </div>
+      <div class="card reveal" role="button" tabindex="0" style="--d:60ms" data-vid="XmvwOtZUGOw" data-title="آخر مكالمة | الحلقة ٥: الصحيان">
         <div class="thumb">
           <img loading="lazy" src="https://i.ytimg.com/vi/XmvwOtZUGOw/maxresdefault.jpg" alt="آخر مكالمة | الحلقة ٥: الصحيان" width="480" height="360">
           <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
@@ -354,8 +368,9 @@ footer .rights{color:var(--ink);font-weight:700;margin-bottom:4px}
           <p>شاف جنازته، وشاف أبوه ماسك التليفون بيبص على آخر مكالمة، وشاف أمه بتنهار. وبعدين صحى.</p>
           <p>الحلقة دي بتقلب الحكاية: الحلم هو اللي رجّعه. عاصم وقف قدام العيادة، قعد في الاستقبال خمس دقايق، وللمرة الأولى في حياته دخل، ولما الدكتور سأله: أنت كويس؟ قال: «لأ».</p>
         </div>
-      </a>
-      <a class="card reveal" style="--d:120ms" href="https://www.youtube.com/watch?v=85lNN42c2Jo" data-vid="85lNN42c2Jo" data-title="آخر مكالمة | الحلقة ٤: اللي ما قربتش">
+        <a class="read" href="episodes/akher-mokalmah-5.html">اقرأ الحكاية كاملة</a>
+      </div>
+      <div class="card reveal" role="button" tabindex="0" style="--d:120ms" data-vid="85lNN42c2Jo" data-title="آخر مكالمة | الحلقة ٤: اللي ما قربتش">
         <div class="thumb">
           <img loading="lazy" src="https://i.ytimg.com/vi/85lNN42c2Jo/maxresdefault.jpg" alt="آخر مكالمة | الحلقة ٤: اللي ما قربتش" width="480" height="360">
           <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
@@ -367,8 +382,9 @@ footer .rights{color:var(--ink);font-weight:700;margin-bottom:4px}
           <p>الحلقة دي هي اللي بتقفل الحساب: الجنازة، والناس واقفة، وأبوه ماسك التليفون بيبص على آخر مكالمة ويقول: «كنت هرجع أكلمه بالليل».</p>
           <p>وأخته واقفة قدام صورته بتقوله: «يا عاصم، أنا بقيت دكتورة». وآدم بيسأل: «بابا فين؟»</p>
         </div>
-      </a>
-      <a class="card reveal" style="--d:180ms" href="https://www.youtube.com/watch?v=C_X2wQHXh6c" data-vid="C_X2wQHXh6c" data-title="آخر مكالمة | الحلقة ٣: كلنا عندنا ظروف">
+        <a class="read" href="episodes/akher-mokalmah-4.html">اقرأ الحكاية كاملة</a>
+      </div>
+      <div class="card reveal" role="button" tabindex="0" style="--d:180ms" data-vid="C_X2wQHXh6c" data-title="آخر مكالمة | الحلقة ٣: كلنا عندنا ظروف">
         <div class="thumb">
           <img loading="lazy" src="https://i.ytimg.com/vi/C_X2wQHXh6c/maxresdefault.jpg" alt="آخر مكالمة | الحلقة ٣: كلنا عندنا ظروف" width="480" height="360">
           <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
@@ -380,8 +396,9 @@ footer .rights{color:var(--ink);font-weight:700;margin-bottom:4px}
           <p>الأوتيل خصم من مرتبه تلات مرات في تلات شهور، والكلمة اللي بيقولهاله أي حد بيسأله هي: «كلنا عندنا ظروف».</p>
           <p>أسماء هي الوحيدة اللي شايفة. في ليلة بتتصل بنورهان وهي بتعيّط: «أنا خايف عليه قوي، هو بيقول إنه تمام وهو مش تمام». وأمه بترد على بنتها بالجملة اللي بترد بيها على نفسها من سنين: «ابني قوي، هيعدي».</p>
         </div>
-      </a>
-      <a class="card reveal" style="--d:240ms" href="https://www.youtube.com/watch?v=KCmWK9QoxYU" data-vid="KCmWK9QoxYU" data-title="آخر مكالمة | الحلقة ٢: آدم">
+        <a class="read" href="episodes/akher-mokalmah-3.html">اقرأ الحكاية كاملة</a>
+      </div>
+      <div class="card reveal" role="button" tabindex="0" style="--d:240ms" data-vid="KCmWK9QoxYU" data-title="آخر مكالمة | الحلقة ٢: آدم">
         <div class="thumb">
           <img loading="lazy" src="https://i.ytimg.com/vi/KCmWK9QoxYU/maxresdefault.jpg" alt="آخر مكالمة | الحلقة ٢: آدم" width="480" height="360">
           <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
@@ -393,8 +410,9 @@ footer .rights{color:var(--ink);font-weight:700;margin-bottom:4px}
           <p>اتصل بأهله، أمه عيّطت من الفرحة، وأبوه قال بصوت متغير: «ألف مبروك يا عاصم، ربنا يحفظه».</p>
           <p>بس الحلقة دي فيها حاجة بتتكسر في الراجل اللي كان فاكر نفسه قوي. آخرها بيدخل شقته، يقفل الباب، وينزلق على الأرض من غير كلمة، وأسماء بتجري عليه وتقوله: «لازم تتكلم مع حد».</p>
         </div>
-      </a>
-      <a class="card reveal" style="--d:300ms" href="https://www.youtube.com/watch?v=xoJgcKE1Qik" data-vid="xoJgcKE1Qik" data-title="آخر مكالمة | الحلقة ١: سندي">
+        <a class="read" href="episodes/akher-mokalmah-2.html">اقرأ الحكاية كاملة</a>
+      </div>
+      <div class="card reveal" role="button" tabindex="0" style="--d:300ms" data-vid="xoJgcKE1Qik" data-title="آخر مكالمة | الحلقة ١: سندي">
         <div class="thumb">
           <img loading="lazy" src="https://i.ytimg.com/vi/xoJgcKE1Qik/maxresdefault.jpg" alt="آخر مكالمة | الحلقة ١: سندي" width="480" height="360">
           <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
@@ -406,7 +424,8 @@ footer .rights{color:var(--ink);font-weight:700;margin-bottom:4px}
           <p>أمه الحاجة منال هي اللي كانت بتصحى قبل الفجر تعمل له الشاي بالنعناع وتقوله: «ربنا يبارك لي فيك يا سندي»، وبتقولها له من وهو عنده ١٢ سنة.</p>
           <p>الغربة والمرتب والعرق كله كان ماشي على الجملة دي، لحد الليلة اللي أسماء استنته فيها وحطت قدامه ورق التحاليل وقالت له وهي بتضحك وبتعيّط في نفس الوقت: «هتبقى أب يا عاصم».</p>
         </div>
-      </a>
+        <a class="read" href="episodes/akher-mokalmah-1.html">اقرأ الحكاية كاملة</a>
+      </div>
       </div>
     </section>
     <section class="series reveal">
@@ -415,7 +434,7 @@ footer .rights{color:var(--ink);font-weight:700;margin-bottom:4px}
         <span class="count">3 حلقات</span>
       </div>
       <div class="grid">
-      <a class="card reveal" style="--d:0ms" href="https://www.youtube.com/watch?v=bvNRTbgKwi8" data-vid="bvNRTbgKwi8" data-title="يعقوب | آخر ليلة | حكاية رعب مصرية | الحلقة 3">
+      <div class="card reveal" role="button" tabindex="0" style="--d:0ms" data-vid="bvNRTbgKwi8" data-title="يعقوب | آخر ليلة | حكاية رعب مصرية | الحلقة 3">
         <div class="thumb">
           <img loading="lazy" src="https://i.ytimg.com/vi/bvNRTbgKwi8/maxresdefault.jpg" alt="يعقوب | آخر ليلة | حكاية رعب مصرية | الحلقة 3" width="480" height="360">
           <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
@@ -427,8 +446,9 @@ footer .rights{color:var(--ink);font-weight:700;margin-bottom:4px}
           <p>الشيخ عبد الرحيم استدعاه وقال له: «هو مش بيهاجم القرية، هو بيهاجمك إنت. وفي ليلة هيجيلك بعرض مش هتقدر ترفضه، وقتها بس هتعرف إنت توبت ولا لأ».</p>
           <p>بعد تلات ليالي، صحى الفجر على ضحك أطفال، ولقى نفسه واقف في بيت أبوه القديم قبل أربعين سنة، والريحة ريحة عيش أمه. آخر ليلة هي اللي هتوضّح يعقوب هيدفع كام، وهيدفع بإيه.</p>
         </div>
-      </a>
-      <a class="card reveal" style="--d:60ms" href="https://www.youtube.com/watch?v=0mnY28JAKjQ" data-vid="0mnY28JAKjQ" data-title="يعقوب | الثمن | حكاية رعب مصرية | الحلقة 2">
+        <a class="read" href="episodes/yaqoub-3.html">اقرأ الحكاية كاملة</a>
+      </div>
+      <div class="card reveal" role="button" tabindex="0" style="--d:60ms" data-vid="0mnY28JAKjQ" data-title="يعقوب | الثمن | حكاية رعب مصرية | الحلقة 2">
         <div class="thumb">
           <img loading="lazy" src="https://i.ytimg.com/vi/0mnY28JAKjQ/maxresdefault.jpg" alt="يعقوب | الثمن | حكاية رعب مصرية | الحلقة 2" width="480" height="360">
           <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
@@ -440,8 +460,9 @@ footer .rights{color:var(--ink);font-weight:700;margin-bottom:4px}
           <p>يعقوب راح للشيخ عبد الرحيم وقال له: «الولد هيروح مني، أنا عارف كيف أصحيه بالطريقة القديمة». الشيخ بص له وقال: «وإنت هتصحيه بإيه؟ بالقوة اللي بتخاف منها؟ السحر مش علاج للسحر، اللي عمله السحر مش بيتصلح بالسحر، بيتصلح بالله».</p>
           <p>فقرر يعقوب حاجة تانية: يقعد جنب الولد، يقرا عليه، وما يبعدش عنه لحظة، ومهما سمع، ما يردش.</p>
         </div>
-      </a>
-      <a class="card reveal" style="--d:120ms" href="https://www.youtube.com/watch?v=kHn32a103_c" data-vid="kHn32a103_c" data-title="يعقوب | الليلة الأولى | حكاية رعب مصرية | الحلقة 1">
+        <a class="read" href="episodes/yaqoub-2.html">اقرأ الحكاية كاملة</a>
+      </div>
+      <div class="card reveal" role="button" tabindex="0" style="--d:120ms" data-vid="kHn32a103_c" data-title="يعقوب | الليلة الأولى | حكاية رعب مصرية | الحلقة 1">
         <div class="thumb">
           <img loading="lazy" src="https://i.ytimg.com/vi/kHn32a103_c/maxresdefault.jpg" alt="يعقوب | الليلة الأولى | حكاية رعب مصرية | الحلقة 1" width="480" height="360">
           <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
@@ -453,7 +474,8 @@ footer .rights{color:var(--ink);font-weight:700;margin-bottom:4px}
           <p>أربعين سنة في السحر، وفي ليلة واحدة سمع صوت راجل بعيد بيقول «حيّ على الصلاة»، مش في ودنه، في صدره. قعد على الأرض وإيده بتترعش، ولأول مرة في حياته ما عرفش يفتح فمه.</p>
           <p>السراج انطفى لوحده، ومن ركن الأوضة جه صوت قرينه اللي خدمه سنين، أبو الظلام، وقال بهدوء: «يا يعقوب، إنت سمعت».</p>
         </div>
-      </a>
+        <a class="read" href="episodes/yaqoub-1.html">اقرأ الحكاية كاملة</a>
+      </div>
       </div>
     </section>
     <section class="series reveal">
@@ -462,7 +484,7 @@ footer .rights{color:var(--ink);font-weight:700;margin-bottom:4px}
         <span class="count">5 حلقات</span>
       </div>
       <div class="grid">
-      <a class="card reveal" style="--d:0ms" href="https://www.youtube.com/watch?v=eealW8FYNDQ" data-vid="eealW8FYNDQ" data-title="لعنة الفراعنة | السجل الأخير | حكاية رعب مصرية | الحلقة 5">
+      <div class="card reveal" role="button" tabindex="0" style="--d:0ms" data-vid="eealW8FYNDQ" data-title="لعنة الفراعنة | السجل الأخير | حكاية رعب مصرية | الحلقة 5">
         <div class="thumb">
           <img loading="lazy" src="https://i.ytimg.com/vi/eealW8FYNDQ/maxresdefault.jpg" alt="لعنة الفراعنة | السجل الأخير | حكاية رعب مصرية | الحلقة 5" width="480" height="360">
           <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
@@ -474,8 +496,9 @@ footer .rights{color:var(--ink);font-weight:700;margin-bottom:4px}
           <p>آخر حلقة بتحكي إزاي اتقفل الحساب: الكشكول وقف لأول مرة من سنين، ولمى قالت: «ما فيش حد ضايع النهارده».</p>
           <p>وتحت القطع، ٤١٢ كارت، ٤١٢ اسم محفوظين متسجلين بحقيقتهم. وكل ما حسن يلاقي زائر واقف بيقرا اسم بصوت واطي، بيقوله: «اقرا بصوت عالي، ما تقلقش، الاسم اللي يتقال بصوت عالي بيفضل موجود».</p>
         </div>
-      </a>
-      <a class="card reveal" style="--d:60ms" href="https://www.youtube.com/watch?v=t2-UQIPnbUU" data-vid="t2-UQIPnbUU" data-title="لعنة الفراعنة | ورقة الأستاذ | حكاية رعب مصرية | الحلقة 4">
+        <a class="read" href="episodes/lanat-alfaraana-5.html">اقرأ الحكاية كاملة</a>
+      </div>
+      <div class="card reveal" role="button" tabindex="0" style="--d:60ms" data-vid="t2-UQIPnbUU" data-title="لعنة الفراعنة | ورقة الأستاذ | حكاية رعب مصرية | الحلقة 4">
         <div class="thumb">
           <img loading="lazy" src="https://i.ytimg.com/vi/t2-UQIPnbUU/maxresdefault.jpg" alt="لعنة الفراعنة | ورقة الأستاذ | حكاية رعب مصرية | الحلقة 4" width="480" height="360">
           <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
@@ -487,8 +510,9 @@ footer .rights{color:var(--ink);font-weight:700;margin-bottom:4px}
           <p>قلبوا كراريس الأستاذ صالح للمرة العاشرة ومفيش جديد، لحد ما لمى قعدت على الأرض وبصت تحت الدرج الأخير، ولقت ورقة متطبق أربع مرات وملزوقة بالشمع الأحمر.</p>
           <p>الأستاذ كان عارف. وفي آخر الحلقة حسن بيقرا ورقة لمى بصوت عالي، واسمها بيبهت في دماغه وفي نفس الوقت قدامه: «اسمها لمى بنت دمشق، باحثة في أسماء الموتى».</p>
         </div>
-      </a>
-      <a class="card reveal" style="--d:120ms" href="https://www.youtube.com/watch?v=0UI5rCmygmE" data-vid="0UI5rCmygmE" data-title="لعنة الفراعنة | الأسماء بترجع | حكاية رعب مصرية | الحلقة 3">
+        <a class="read" href="episodes/lanat-alfaraana-4.html">اقرأ الحكاية كاملة</a>
+      </div>
+      <div class="card reveal" role="button" tabindex="0" style="--d:120ms" data-vid="0UI5rCmygmE" data-title="لعنة الفراعنة | الأسماء بترجع | حكاية رعب مصرية | الحلقة 3">
         <div class="thumb">
           <img loading="lazy" src="https://i.ytimg.com/vi/0UI5rCmygmE/maxresdefault.jpg" alt="لعنة الفراعنة | الأسماء بترجع | حكاية رعب مصرية | الحلقة 3" width="480" height="360">
           <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
@@ -500,8 +524,9 @@ footer .rights{color:var(--ink);font-weight:700;margin-bottom:4px}
           <p>لمى قسمت الكراريس جروبات، وكل جروب ليه ملف فيه القطعة والأثر والحقيقة اللي يعرفوها. وكل ما ملف يتقفل، حاجة غريبة بتحصل في المبنى.</p>
           <p>وفي نص الحلقة، حسن بيلاقي في جيبه ورقة بخط إيده من زمان، مكتوب فيها اسم لمى، وهي نفسها اللي بتفتكره وتكتب اسمه كل يوم من سنين. قرا بصوت عالي، واسمها رجع لمكانه، وقالت له: «فاضل ٣٧ اسم، وفي القبو حرف واحد».</p>
         </div>
-      </a>
-      <a class="card reveal" style="--d:180ms" href="https://www.youtube.com/watch?v=7ij1GasWw1o" data-vid="7ij1GasWw1o" data-title="لعنة الفراعنة | ماسح الأسماء | حكاية رعب مصرية | الحلقة 2">
+        <a class="read" href="episodes/lanat-alfaraana-3.html">اقرأ الحكاية كاملة</a>
+      </div>
+      <div class="card reveal" role="button" tabindex="0" style="--d:180ms" data-vid="7ij1GasWw1o" data-title="لعنة الفراعنة | ماسح الأسماء | حكاية رعب مصرية | الحلقة 2">
         <div class="thumb">
           <img loading="lazy" src="https://i.ytimg.com/vi/7ij1GasWw1o/maxresdefault.jpg" alt="لعنة الفراعنة | ماسح الأسماء | حكاية رعب مصرية | الحلقة 2" width="480" height="360">
           <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
@@ -513,8 +538,9 @@ footer .rights{color:var(--ink);font-weight:700;margin-bottom:4px}
           <p>وفتحوا دولاب الأستاذ صالح، أستاذ حسن اللي كان بيقعد في المخزن بالليل وكل ما يسأله يقول له: «جرد يا حسن». لقوا تسع كراريس مرتبة بالسنين، كلها عن حاجة واحدة: القطع اللي اتشال منها اسم.</p>
           <p>وفي آخر الحلقة تسجيل بيرجع يعدّ الأسماء زي الغياب في المدرسة. ولما اسم بيتندى ومحدش بيرد، الراجل الهادي بيقول: «غايب لسه».</p>
         </div>
-      </a>
-      <a class="card reveal" style="--d:240ms" href="https://www.youtube.com/watch?v=BqyukKSZ2QI" data-vid="BqyukKSZ2QI" data-title="لعنة الفراعنة | الباب الوهمي | حكاية رعب مصرية | الحلقة 1">
+        <a class="read" href="episodes/lanat-alfaraana-2.html">اقرأ الحكاية كاملة</a>
+      </div>
+      <div class="card reveal" role="button" tabindex="0" style="--d:240ms" data-vid="BqyukKSZ2QI" data-title="لعنة الفراعنة | الباب الوهمي | حكاية رعب مصرية | الحلقة 1">
         <div class="thumb">
           <img loading="lazy" src="https://i.ytimg.com/vi/BqyukKSZ2QI/maxresdefault.jpg" alt="لعنة الفراعنة | الباب الوهمي | حكاية رعب مصرية | الحلقة 1" width="480" height="360">
           <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
@@ -526,7 +552,8 @@ footer .rights{color:var(--ink);font-weight:700;margin-bottom:4px}
           <p>الباب مش متشالش بالوقت، اتشال بالأزميل. حد قصد يمسح اللي كان مكتوب في الخانة، وأول ما حسن لمسه حس إن حاجة في المكان اتغيرت.</p>
           <p>وبعدها بيظهر في حياته اسم: لمى، الباحثة اللي بتجمع أسماء الموتى في كشكول. وفي الكشكول حرف بيرجع تحت اسم مكتوب بخط قديم مرتعش، وجملة محفورة على الورق: «بترجع لي بيتي حتة حتة».</p>
         </div>
-      </a>
+        <a class="read" href="episodes/lanat-alfaraana-1.html">اقرأ الحكاية كاملة</a>
+      </div>
       </div>
     </section>
     <section class="series reveal">
@@ -535,7 +562,7 @@ footer .rights{color:var(--ink);font-weight:700;margin-bottom:4px}
         <span class="count">5 حلقات</span>
       </div>
       <div class="grid">
-      <a class="card reveal" style="--d:0ms" href="https://www.youtube.com/watch?v=WpT-ANl0rlo" data-vid="WpT-ANl0rlo" data-title="الساعة 2:45 | افتح الباب | حكاية رعب مصرية | الحلقة 5">
+      <div class="card reveal" role="button" tabindex="0" style="--d:0ms" data-vid="WpT-ANl0rlo" data-title="الساعة 2:45 | افتح الباب | حكاية رعب مصرية | الحلقة 5">
         <div class="thumb">
           <img loading="lazy" src="https://i.ytimg.com/vi/WpT-ANl0rlo/maxresdefault.jpg" alt="الساعة 2:45 | افتح الباب | حكاية رعب مصرية | الحلقة 5" width="480" height="360">
           <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
@@ -547,8 +574,9 @@ footer .rights{color:var(--ink);font-weight:700;margin-bottom:4px}
           <p>الحلقة الأخيرة بتكمّل الليلة دي لآخرها: كريم واقف قدام الباب، وإيده على المقبض، ومش عارف اللي بره هو ولا حاجة بتتكلم بصوته.</p>
           <p>وفي الآخر، الجملة اللي كان مستني حد يقولها بداله: «سامحني يا تامر». وباب بيتقفل برفق، مش بيتخبط، والعدد وقف. عم سيد قال إن الدفتر برد، حسام خرج من المستشفى، وكريم وتامر رجعوا يتكلموا زي زمان. أصعب حاجة ما بتبقاش إنك تقول اللي حصل، أصعب حاجة إنك تقول اللي حسيته.</p>
         </div>
-      </a>
-      <a class="card reveal" style="--d:60ms" href="https://www.youtube.com/watch?v=4ErmuMfe8ak" data-vid="4ErmuMfe8ak" data-title="الساعة 2:45 | العدد الكامل | حكاية رعب مصرية | الحلقة 4">
+        <a class="read" href="episodes/elsa3a-2-45-5.html">اقرأ الحكاية كاملة</a>
+      </div>
+      <div class="card reveal" role="button" tabindex="0" style="--d:60ms" data-vid="4ErmuMfe8ak" data-title="الساعة 2:45 | العدد الكامل | حكاية رعب مصرية | الحلقة 4">
         <div class="thumb">
           <img loading="lazy" src="https://i.ytimg.com/vi/4ErmuMfe8ak/maxresdefault.jpg" alt="الساعة 2:45 | العدد الكامل | حكاية رعب مصرية | الحلقة 4" width="480" height="360">
           <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
@@ -560,8 +588,9 @@ footer .rights{color:var(--ink);font-weight:700;margin-bottom:4px}
           <p>وقعد على الأرض وافتكر جملة حسام، المريض اللي في المستشفى: «هو مش بياخد حد، هو بيكمّل العدد». يعني تامر لسه موجود، واقف في مكان ما، مستني.</p>
           <p>وفي الحلقة دي كريم بيكسر الحاجة اللي كانت ماسكة العمارة، ويرجّع الدفتر لعم سيد بصفحات بيضاء، وينام ملء جفونه أول مرة من سنين. صحى الساعة ٣:٤٥ على رسالة صوتية من رقمه هو: «كريم، افتح الباب، أنا لسه بره».</p>
         </div>
-      </a>
-      <a class="card reveal" style="--d:120ms" href="https://www.youtube.com/watch?v=tuALjhiP0ME" data-vid="tuALjhiP0ME" data-title="الساعة 2:45 | التالت اللي ماشي معانا | حكاية رعب مصرية | الحلقة 3">
+        <a class="read" href="episodes/elsa3a-2-45-4.html">اقرأ الحكاية كاملة</a>
+      </div>
+      <div class="card reveal" role="button" tabindex="0" style="--d:120ms" data-vid="tuALjhiP0ME" data-title="الساعة 2:45 | التالت اللي ماشي معانا | حكاية رعب مصرية | الحلقة 3">
         <div class="thumb">
           <img loading="lazy" src="https://i.ytimg.com/vi/tuALjhiP0ME/maxresdefault.jpg" alt="الساعة 2:45 | التالت اللي ماشي معانا | حكاية رعب مصرية | الحلقة 3" width="480" height="360">
           <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
@@ -573,8 +602,9 @@ footer .rights{color:var(--ink);font-weight:700;margin-bottom:4px}
           <p>وفي صفحة قديمة كان مكتوب اسم ماهر، وتحته سطر: «أنا وأخويا نمنا في الشقة دي، صحيت لوحدي».</p>
           <p>الحلقة دي بتقلب كل حاجة. تامر مسك المرايا من إيد كريم وكسرها على الأرض، والضلمة بقت كاملة، ولما النور رجع كريم كان لوحده. الكاميرا وريت آخر لقطة: كريم واقف قدام الباب بيبتسم ابتسامة واسعة، وتامر في الطرقة بيصرخ من غير صوت. وفي الدفتر سطر جديد بخط إيد كريم: «تامر دخل بدالي، والعدد لسه ناقص واحد».</p>
         </div>
-      </a>
-      <a class="card reveal" style="--d:180ms" href="https://www.youtube.com/watch?v=JTh2vuj7a7k" data-vid="JTh2vuj7a7k" data-title="الساعة 2:45 | لسه فاضل واحد | حكاية رعب مصرية | الحلقة 2">
+        <a class="read" href="episodes/elsa3a-2-45-3.html">اقرأ الحكاية كاملة</a>
+      </div>
+      <div class="card reveal" role="button" tabindex="0" style="--d:180ms" data-vid="JTh2vuj7a7k" data-title="الساعة 2:45 | لسه فاضل واحد | حكاية رعب مصرية | الحلقة 2">
         <div class="thumb">
           <img loading="lazy" src="https://i.ytimg.com/vi/JTh2vuj7a7k/maxresdefault.jpg" alt="الساعة 2:45 | لسه فاضل واحد | حكاية رعب مصرية | الحلقة 2" width="480" height="360">
           <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
@@ -586,8 +616,9 @@ footer .rights{color:var(--ink);font-weight:700;margin-bottom:4px}
           <p>في التسجيل كانوا تلاتة. كريم قدام، تامر وراه، وفي حد تالت ماشي في آخر الصف، طويل، وشه مش باين، وبيمشي من غير ما يحرك رجليه كأنه بيتزحلق على الأرض. وقف في نص الطرقة، رفع راسه ناحية الكاميرا، ومن الشاشة جه همس: «كريم، لسه فاضل واحد».</p>
           <p>وفي الدفتر اللي في شنطة كريم، الصفحة الفاضية اللي عم سيد كان بيتكلم عليها، اتملت بخط إيده: «الليلة الجاية هو هيعدي معانا الباب، ومحدش فينا هيبقى هو».</p>
         </div>
-      </a>
-      <a class="card reveal" style="--d:240ms" href="https://www.youtube.com/watch?v=rEPCMkRkbZg" data-vid="rEPCMkRkbZg" data-title="الساعة 2:45 | حكاية رعب مصرية | الحلقة 1">
+        <a class="read" href="episodes/elsa3a-2-45-2.html">اقرأ الحكاية كاملة</a>
+      </div>
+      <div class="card reveal" role="button" tabindex="0" style="--d:240ms" data-vid="rEPCMkRkbZg" data-title="الساعة 2:45 | حكاية رعب مصرية | الحلقة 1">
         <div class="thumb">
           <img loading="lazy" src="https://i.ytimg.com/vi/rEPCMkRkbZg/maxresdefault.jpg" alt="الساعة 2:45 | حكاية رعب مصرية | الحلقة 1" width="480" height="360">
           <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
@@ -599,7 +630,8 @@ footer .rights{color:var(--ink);font-weight:700;margin-bottom:4px}
           <p>صاحب العمارة، عم سيد، مسك المفتاح في إيده كأنه تقيل وقال له: «الشقة نظيفة يا بيه وما فيهاش عيب، بس...» وسكت. اللي قبله ما كملش شهر.</p>
           <p>كريم قال له إنه مش بيخاف. أول ليلة سمع الخطوات، وفي الآخر لمّ هدومه في نص ساعة وطلع. بس الحكاية مش في الشقة: بقى كل ليلة الساعة ٣:٤٥ يصحى ويسمع الخطوات في الطرقة اللي بره أوضة نومه، وآخر ليلة سمع صوت نفسه بيهمس من ورا الباب: «افتح يا كريم، أنا تعبت».</p>
         </div>
-      </a>
+        <a class="read" href="episodes/elsa3a-2-45-1.html">اقرأ الحكاية كاملة</a>
+      </div>
       </div>
     </section>
     <section class="series reveal">
@@ -608,7 +640,7 @@ footer .rights{color:var(--ink);font-weight:700;margin-bottom:4px}
         <span class="count">8 حلقات</span>
       </div>
       <div class="grid">
-      <a class="card reveal" style="--d:0ms" href="https://www.youtube.com/watch?v=suPKloP7ZRs" data-vid="suPKloP7ZRs" data-title="الأسانسير فتح على دور مش موجود | حكاية رعب مصرية | الحلقة 6">
+      <div class="card reveal" role="button" tabindex="0" style="--d:0ms" data-vid="suPKloP7ZRs" data-title="الأسانسير فتح على دور مش موجود | حكاية رعب مصرية | الحلقة 6">
         <div class="thumb">
           <img loading="lazy" src="https://i.ytimg.com/vi/suPKloP7ZRs/maxresdefault.jpg" alt="الأسانسير فتح على دور مش موجود | حكاية رعب مصرية | الحلقة 6" width="480" height="360">
           <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
@@ -620,8 +652,9 @@ footer .rights{color:var(--ink);font-weight:700;margin-bottom:4px}
           <p>يوسف نقل أمه المريضة لشقة جدته القديمة عشان الإيجار. أول مرة دخل الأسانسير لوحده، الباب اتفتح على حيطة طوب. المرة التانية خطى خطوة وطلع، لقى ممر بيشبه ممر عمارتهم بالظبط، وفي شقة جدته راجل قاعد لابس بيجامته وبيشرب شاي، ولما اتلف كان هو، أكبر منه بخمسة وعشرين سنة.</p>
           <p>وعم رجب البواب حكى له عن دور الدكتور شوقري سنة ١٩٤٨: اللي بينزل هناك بيرجع ناقص سنة، والسنة دي بتتنقل لحد تاني.</p>
         </div>
-      </a>
-      <a class="card reveal" style="--d:0ms" href="https://www.youtube.com/watch?v=g483Vn-4rRY" data-vid="g483Vn-4rRY" data-title="اللي بيعيش بالليل | حكاية رعب مصرية | الحلقة 5">
+        <a class="read" href="episodes/el-ascenseur-dawr-mesh-mawgoud.html">اقرأ الحكاية كاملة</a>
+      </div>
+      <div class="card reveal" role="button" tabindex="0" style="--d:0ms" data-vid="g483Vn-4rRY" data-title="اللي بيعيش بالليل | حكاية رعب مصرية | الحلقة 5">
         <div class="thumb">
           <img loading="lazy" src="https://i.ytimg.com/vi/g483Vn-4rRY/maxresdefault.jpg" alt="اللي بيعيش بالليل | حكاية رعب مصرية | الحلقة 5" width="480" height="360">
           <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
@@ -633,8 +666,9 @@ footer .rights{color:var(--ink);font-weight:700;margin-bottom:4px}
           <p>أمه ماتت في مارس، الساعة ٤:٠٧ الصبح، وهو كان نايم في الأوضة اللي جنبها والباب كان مفتوح، وما سمعش حاجة.</p>
           <p>وفي موبايله صورة واحدة مش فاكر إنه صوّرها: هو نايم في السرير، والساعة ٤:٠٧، وفي ركن الصورة إيد كبيرة ممدودة على الكاميرا، إيد ست، وفي صوابعها خاتم ذهب. الخاتم ده كان في إيد أمه لحد يوم ما ماتت. وفي الآخر سامح نزل السوق، جاب بيض وجبنة وعيش، وعمل فطار بنفسه أول مرة في حياته، وحطّ طبقين.</p>
         </div>
-      </a>
-      <a class="card reveal" style="--d:60ms" href="https://www.youtube.com/watch?v=6bjRFxL--AI" data-vid="6bjRFxL--AI" data-title="الوعد | حكاية رعب مصرية | الحلقة 4">
+        <a class="read" href="episodes/elli-bye3ish-belleil.html">اقرأ الحكاية كاملة</a>
+      </div>
+      <div class="card reveal" role="button" tabindex="0" style="--d:60ms" data-vid="6bjRFxL--AI" data-title="الوعد | حكاية رعب مصرية | الحلقة 4">
         <div class="thumb">
           <img loading="lazy" src="https://i.ytimg.com/vi/6bjRFxL--AI/maxresdefault.jpg" alt="الوعد | حكاية رعب مصرية | الحلقة 4" width="480" height="360">
           <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
@@ -646,8 +680,9 @@ footer .rights{color:var(--ink);font-weight:700;margin-bottom:4px}
           <p>بس أرض القرية دي بتاخد مننا. في المرة دي لقى ورقة فيها اسم واحد من أهله: «يوسف سامح، سبع سنين، ٢٠٢٦»، وتحتها بخط أبوه: «المية مش عايزة اللي بيدفع، المية عايزة اللي بتحبه».</p>
           <p>وسامح قعد على الأرض والدفتر في إيده، حاسس إن القرية كلها بتقفل عليه. وهو ده اللي بقى بيكتب لكم الحكاية من شقته في القاهرة، وابنه نايم في الأوضة والباب مقفول، وسمع صوت ماكينة ري في الشارع اللي تحت البيت. والقاهرة ما فيهاش غيط.</p>
         </div>
-      </a>
-      <a class="card reveal" style="--d:120ms" href="https://www.youtube.com/watch?v=5rxftjyPD0w" data-vid="5rxftjyPD0w" data-title="الجار اللي بيسلم | حكاية رعب مصرية | الحلقة 3">
+        <a class="read" href="episodes/elwa3d.html">اقرأ الحكاية كاملة</a>
+      </div>
+      <div class="card reveal" role="button" tabindex="0" style="--d:120ms" data-vid="5rxftjyPD0w" data-title="الجار اللي بيسلم | حكاية رعب مصرية | الحلقة 3">
         <div class="thumb">
           <img loading="lazy" src="https://i.ytimg.com/vi/5rxftjyPD0w/maxresdefault.jpg" alt="الجار اللي بيسلم | حكاية رعب مصرية | الحلقة 3" width="480" height="360">
           <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
@@ -659,8 +694,9 @@ footer .rights{color:var(--ink);font-weight:700;margin-bottom:4px}
           <p>صاحب الشقة قال له: «تعالى شوفها، بس عايز أقول لك حاجة، الشقة فاضية من سنين». مصطفى سكن، وقعد يتعرف على عم شعبان اللي قاعد على كرسي بلاستيك قدام العمارة وشايف كل حاجة.</p>
           <p>وفي الآخر، شاب جديد بيسأل عم شعبان عن «الراجل العجوز اللي بيقف عند العمود ده كل يوم الصبح»، وعم شعبان بيبص في الناحية اللي الشاب بيشاور عليها ويقول: «يا بيه، ما فيش حد واقف عند العمود ده».</p>
         </div>
-      </a>
-      <a class="card reveal" style="--d:180ms" href="https://www.youtube.com/watch?v=hnnEjJz0nkA" data-vid="hnnEjJz0nkA" data-title="صوت أمي | حكاية رعب مصرية | الحلقة 2">
+        <a class="read" href="episodes/elgar-elli-bysallem.html">اقرأ الحكاية كاملة</a>
+      </div>
+      <div class="card reveal" role="button" tabindex="0" style="--d:180ms" data-vid="hnnEjJz0nkA" data-title="صوت أمي | حكاية رعب مصرية | الحلقة 2">
         <div class="thumb">
           <img loading="lazy" src="https://i.ytimg.com/vi/hnnEjJz0nkA/maxresdefault.jpg" alt="صوت أمي | حكاية رعب مصرية | الحلقة 2" width="480" height="360">
           <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
@@ -672,8 +708,9 @@ footer .rights{color:var(--ink);font-weight:700;margin-bottom:4px}
           <p>أمه ماتت بجلطة، وكانت بتتعب من الضغط، وهو كان بيقول لها: «يا حاجة قللي الملح»، وكانت ترد: «أنا عشت ٦٦ سنة بالملح، هموت من غيره؟»</p>
           <p>من الليلة اللي بعدها بقى بيرن على رقمها كل ليلة ٣:١٥. مش عشان يسمع صوتها، عشان يسمع الرنة، عشان يحس إن في حد في الناحية التانية شايفه. الليلة اللي فاتت حد رد: «الو». وفي الخلفية صوت تليفزيون وعيال وست بتقول: «مين على الباب يا محمد؟»</p>
         </div>
-      </a>
-      <a class="card reveal" style="--d:240ms" href="https://www.youtube.com/watch?v=gxAmQFCbnCE" data-vid="gxAmQFCbnCE" data-title="الطابق اللي مش في اللوحة | حكاية رعب مصرية | الحلقة 1">
+        <a class="read" href="episodes/sot-ommi.html">اقرأ الحكاية كاملة</a>
+      </div>
+      <div class="card reveal" role="button" tabindex="0" style="--d:240ms" data-vid="gxAmQFCbnCE" data-title="الطابق اللي مش في اللوحة | حكاية رعب مصرية | الحلقة 1">
         <div class="thumb">
           <img loading="lazy" src="https://i.ytimg.com/vi/gxAmQFCbnCE/maxresdefault.jpg" alt="الطابق اللي مش في اللوحة | حكاية رعب مصرية | الحلقة 1" width="480" height="360">
           <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
@@ -685,8 +722,9 @@ footer .rights{color:var(--ink);font-weight:700;margin-bottom:4px}
           <p>قرر يجيبها تقعد معاه، وبقى كل يوم بيوصلها بالاسانسير، لحد الليلة اللي لاحظ فيها إن في زرار في اللوحة مش زي الزراير التانية، وطابق مش في اللوحة أصلًا.</p>
           <p>وفي الآخر، ورقة صغيرة في جيبه، مطبوعة، مكتوب فيها: «الدفعة الجاية ٢٠٢٩»، وتحتها بخط إيده: «هي هتتعب تاني في ٢٠٢٩، وأنا مش هستحمل». والورقة مكتوبة قبل ما يركب الاسانسير بأسبوع.</p>
         </div>
-      </a>
-      <a class="card reveal" style="--d:300ms" href="https://www.youtube.com/watch?v=07lqL_NyqvM" data-vid="07lqL_NyqvM" data-vertical="1" data-title="اللي بيحصل بعد الجواز | محمود وأسمهان">
+        <a class="read" href="episodes/eltabaq-elli-mesh-fel-lawha.html">اقرأ الحكاية كاملة</a>
+      </div>
+      <div class="card reveal" role="button" tabindex="0" style="--d:300ms" data-vid="07lqL_NyqvM" data-vertical="1" data-title="اللي بيحصل بعد الجواز | محمود وأسمهان">
         <div class="thumb">
           <img loading="lazy" src="https://i.ytimg.com/vi/07lqL_NyqvM/maxresdefault.jpg" alt="اللي بيحصل بعد الجواز | محمود وأسمهان" width="480" height="360">
           <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
@@ -698,8 +736,9 @@ footer .rights{color:var(--ink);font-weight:700;margin-bottom:4px}
           <p>حبها بجد. شغله في أسيوط وهي في القاهرة، وكان يفضل مسافر طول الليل، ينزل الصبح، يقعد معاها يوم واحد بس، ويطلع يركب القطر تاني.</p>
           <p>بس اللي بيحصل بعد الجواز حاجة تانية: المسافة اللي كان بيقطعها بحب بقت بتقطع فيه. وفي الآخر بيقول لها: «أنا اللي ندمان، بس الفرق بيني وبينك إن أنا ندمان إني حبيتك بجد». ويسيبها ويقفل الباب وراها.</p>
         </div>
-      </a>
-      <a class="card reveal" style="--d:300ms" href="https://www.youtube.com/watch?v=HmxRN-VuZqo" data-vid="HmxRN-VuZqo" data-title="المسيح الدجال | أعظم فتنة في التاريخ">
+        <a class="read" href="episodes/mahmoud-w-asma7an.html">اقرأ الحكاية كاملة</a>
+      </div>
+      <div class="card reveal" role="button" tabindex="0" style="--d:300ms" data-vid="HmxRN-VuZqo" data-title="المسيح الدجال | أعظم فتنة في التاريخ">
         <div class="thumb">
           <img loading="lazy" src="https://i.ytimg.com/vi/HmxRN-VuZqo/maxresdefault.jpg" alt="المسيح الدجال | أعظم فتنة في التاريخ" width="480" height="360">
           <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
@@ -711,7 +750,8 @@ footer .rights{color:var(--ink);font-weight:700;margin-bottom:4px}
           <p>الحلقة دي مش حكاية، دي تفصيل لوصف النبي للدجال، وللحاجات اللي بتحصل قبله، وللحاجات اللي بتحميك منه: إنك تستعيذ بالله منه، وتتبيّن في أي خبر، وما تصدقش حتى لو الشكل حقيقي، وأهمهم إنك تعرف ربنا كويس.</p>
           <p>ونهايته معروفة: مهما طالت فتنته، هينزل عيسى بن مريم عليه السلام ويقابله عند باب لُد في فلسطين، وأول ما الدجال يشوفه هيدوب زي ما الملح بيدوب في المية.</p>
         </div>
-      </a>
+        <a class="read" href="episodes/elmasih-eldaggal.html">اقرأ الحكاية كاملة</a>
+      </div>
       </div>
     </section>
   </section>
@@ -988,6 +1028,19 @@ footer .rights{color:var(--ink);font-weight:700;margin-bottom:4px}
     <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-2569897201343901" data-ad-slot="3420755582" data-ad-format="auto" data-full-width-responsive="true"></ins>
     <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
   </div>
+
+  <section id="written">
+    <h2 class="sec-title">الحكايات مكتوبة</h2>
+    <p class="sec-sub">كل حكاية ليها صفحة فيها نصها والفيديو مع بعض — تقراها، تسمعها، أو الاتنين</p>
+    <div class="written-grid">
+      <a class="written-card reveal" href="episodes/"><b>كل الحكايات المكتوبة</b><span>27 صفحة — نص كل حكاية والفيديو بتاعها</span></a>
+      <a class="written-card reveal" href="episodes/#last-call"><b>آخر مكالمة</b><span>6 حلقات — عاصم والغربة وأسماء وآدم</span></a>
+      <a class="written-card reveal" href="episodes/#faraana"><b>لعنة الفراعنة</b><span>5 حلقات — حسن ولمى والباب الوهمي</span></a>
+      <a class="written-card reveal" href="episodes/#clock"><b>الساعة 2:45</b><span>5 حلقات — كريم وتامر والدفتر</span></a>
+      <a class="written-card reveal" href="episodes/#yaqoub"><b>يعقوب</b><span>3 حلقات — ساحر نوبي بيحاول يتوب</span></a>
+      <a class="written-card reveal" href="episodes/#standalone"><b>حكايات منفصلة</b><span>8 حكايات كاملة في حلقة واحدة</span></a>
+    </div>
+  </section>
 
   <section class="about" id="about">
     <h2 class="sec-title">عن القناة</h2>
@@ -1359,6 +1412,11 @@ function closePlayer(){
   document.body.style.overflow = '';
   if (lastCard) lastCard.focus();
 }
+document.querySelectorAll('.card[data-vid]').forEach(function(el){
+  el.addEventListener('keydown', function(e){
+    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); el.click(); }
+  });
+});
 document.querySelectorAll('[data-vid]').forEach(function(el){
   el.addEventListener('click', function(e){
     e.preventDefault();
