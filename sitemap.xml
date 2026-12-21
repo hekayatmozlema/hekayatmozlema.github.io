@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://hekayatmozlema.github.io/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://hekayatmozlema.github.io/episodes/</loc><lastmod>2026-12-19</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url><loc>https://hekayatmozlema.github.io/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://hekayatmozlema.github.io/episodes/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://hekayatmozlema.github.io/about.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://hekayatmozlema.github.io/contact.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://hekayatmozlema.github.io/privacy.html</loc><lastmod>2026-12-19</lastmod></url>
@@ -25,6 +25,17 @@
   <url><loc>https://hekayatmozlema.github.io/episodes/elsa3a-2-45-4.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://hekayatmozlema.github.io/episodes/elsa3a-2-45-5.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://hekayatmozlema.github.io/episodes/el-ascenseur-dawr-mesh-mawgoud.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url>
+    <loc>https://hekayatmozlema.github.io/episodes/dawr9.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://hekayatmozlema.github.io/assets/dawr9-poster.jpg</video:thumbnail_loc>
+      <video:title>الدور التاسع</video:title>
+      <video:description>يوسف، فني صيانة المصاعد، يصل إلى عمارة بوسط البلد عند 2:13 فجرًا ويجد أسانسيرًا يفتح على الدور التاسع.</video:description>
+      <video:content_loc>https://hekayatmozlema.github.io/video/dawr9.mp4</video:content_loc>
+      <video:duration>559</video:duration>
+    </video:video>
+  </url>
   <url><loc>https://hekayatmozlema.github.io/episodes/elli-bye3ish-belleil.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://hekayatmozlema.github.io/episodes/elwa3d.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://hekayatmozlema.github.io/episodes/elgar-elli-bysallem.html</loc><lastmod>2026-12-19</lastmod></url>
